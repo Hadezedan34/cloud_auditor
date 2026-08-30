@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud_auditor"  #'
+version = "0.1.1"
+description = "Layer 7 Cloud-Aware Web Security Auditor"
+readme = "README.md"
+authors = [{ name = "Hadi" }]
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.28.0"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/hadezedan34/cloud_auditor"

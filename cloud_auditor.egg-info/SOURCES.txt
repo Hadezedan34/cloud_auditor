@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+cloud_auditor/__init__.py
+cloud_auditor/scanner.py
+cloud_auditor.egg-info/PKG-INFO
+cloud_auditor.egg-info/SOURCES.txt
+cloud_auditor.egg-info/dependency_links.txt
+cloud_auditor.egg-info/requires.txt
+cloud_auditor.egg-info/top_level.txt
